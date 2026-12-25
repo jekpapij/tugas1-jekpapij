@@ -1,0 +1,16 @@
+# Repository dan cache: tidak dibutuhkan di dalam image
+.git/
+.github/
+**/__pycache__/
+**/.ipynb_checkpoints/
+.tmp/
+.vscode/
+
+# Data besar dan hasil olahan: di-mount lewat `-v` saat `docker run`,
+# atau diunduh ulang sesuai data/README.md (jangan ikut dibakukan ke image)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+output/figures/*
+!output/figures/.gitkeep
